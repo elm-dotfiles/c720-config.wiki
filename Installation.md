@@ -19,10 +19,21 @@ Once you enter, install various essentials:
 sudo apt-get install git nano rxvt-unicode software-properties-common python-software-properties man vim-gtk tmux psmisc
 ```
 
+***
+
+##Keyboard Setup
+
 Change the keyboard model to chromebook:  
 ```
 sudo sed -i 's/^XKBMODEL=.*$/XKBMODEL="chromebook"/g' /etc/default/keyboard
 ```
+
+Change the search key to a super key:  
+```
+echo 'change search key to super' >> ~/.xinitrc
+echo 'xmodmap -e "keycode 133 = Super_L"' >> ~/.xinitrc
+```
+
 
 
 
