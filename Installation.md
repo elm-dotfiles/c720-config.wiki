@@ -19,5 +19,10 @@ Once you enter, install various essentials:
 sudo apt-get install git nano rxvt-unicode software-properties-common python-software-properties man vim-gtk tmux psmisc
 ```
 
+Change the keyboard model to chromebook:  
+```
+sudo sed -i 's/^XKBMODEL=.*$/XKBMODEL="chromebook"/g' /etc/default/keyboard
+```
+
 
 
