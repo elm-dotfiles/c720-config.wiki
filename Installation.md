@@ -9,3 +9,10 @@ sudo sh ~/Downloads/crouton -u -n trusty -t xiwi
 sudo sh ~/Downloads/crouton -u -n trusty -t keyboard
 ```
 
+Enter the chroot:  
+```
+sudo enter-chroot -n trusty
+```
+
+
+
