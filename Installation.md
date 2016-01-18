@@ -16,7 +16,7 @@ sudo enter-chroot -n trusty
 
 Once you enter, install various essentials:  
 ```
-sudo apt-get install git nano rxvt-unicode software-properties-common python-software-properties man vim-gtk tmux psmisc
+sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man vim-gtk tmux psmisc
 ```
 
 ***
@@ -34,6 +34,15 @@ echo 'change search key to super' >> ~/.xinitrc
 echo 'xmodmap -e "keycode 133 = Super_L"' >> ~/.xinitrc
 ```
 
-
+Do the following to allow urxvt to accept copy and paste (ctrl+shift+c / ctrl+shift+v):  
+```
+echo 'allow copy & paste in urxvt' >> ~/.Xresources
+echo URxvt.perl-ext-common: default,clipboard >> ~/.Xresources
+echo URxvt.iso14755: False >> ~/.Xresources
+echo URxvt.keysym.Shift-Control-C: perl:clipboard:copy >> ~/.Xresources
+echo URxvt.keysym.Shift-Control-V: perl:clipboard:paste >> ~/.Xresources
+echo URxvt.clipboard.copycmd:	xsel -ib >> ~/.Xresources
+echo URxvt.clipboard.pastecmd: xsel -ob >> ~/.Xresources
+```
 
 
