@@ -14,5 +14,10 @@ Enter the chroot:
 sudo enter-chroot -n trusty
 ```
 
+Once you enter, install various essentials:  
+```
+sudo apt-get install git nano rxvt-unicode software-properties-common python-software-properties man vim-gtk tmux psmisc
+```
+
 
 
