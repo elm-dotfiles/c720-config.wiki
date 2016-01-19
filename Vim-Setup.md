@@ -38,16 +38,9 @@ let g:syntastic_check_on_wq = 0
 Add these lines to the bottom for my preferred syntax checkers: 
 ```
 " syntastic checkers
-let g:syntastic_javascript_checkers = ['eslint'] 
-let g:syntastic_sql_checkers = ['sqlint']
-let g:syntastic_html_checkers = ['jshint']
-let g:syntastic_jade_checkers = ['jade_lint']
-let g:syntastic_JSON_checkers = ['jsonlint']
 let g:syntastic_Markdown_checkers = ['mdl']
-let g:syntastic_LESS_checkers = ['lessc']
-let g:syntastic_python_checkers = ['flake8']
-let g:syntastic_r_checkers = ['lint']
 ```
+**SQL**  
 
 Install sqlint:
 ```
@@ -55,22 +48,75 @@ sudo gem install rake rspec bundler pg_query
 sudo gem install sqlint
 ```
 
-Install eslint, jshint, less, jade-lint:
+Add this line to your ~/.vimrc
 ```
-sudo npm install eslint -g
-sudo npm install jshint -g
-sudo npm install jade-lint -g
-sudo npm install less -g
+let g:syntastic_sql_checkers = ['sqlint']
 ```
 
+**Javascript**
+Install eslint:
+```
+sudo npm install eslint -g
+```
+Add this line to ~/.vimrc:
+```
+let g:syntastic_javascript_checkers = ['eslint'] 
+```
+
+**HTML**
+Install jshint:
+```
+sudo npm install jshint -g
+```
+Add this line to ~/.vimrc:
+```
+let g:syntastic_html_checkers = ['jshint']
+```
+
+**LESS**
+Install LESS:
+```
+sudo npm install less -g
+```
+Add this line to ~/.vimrc:
+```
+let g:syntastic_LESS_checkers = ['lessc']
+```
+
+**Jade**
+Install jade-lint:
+```
+sudo npm install jade-lint -g
+```
+Add this line to ~/.vimrc:
+```
+let g:syntastic_jade_checkers = ['jade_lint']
+```
+
+**JSON**
+Install json-lint:
+```
+sudo npm install json-lint -g
+```
+Add this line to ~/.vimrc:
+```
+let g:syntastic_json_checkers = ['jsonlint']
+```
+
+**Python**
 Install flake8:
 ```
 sudo pip install flake8
 ```
-
-Open R with `sudo R` and type the following to install the r linter:
+Add this line to ~/.vimrc:
 ```
-install.packages("lint") #fix this?
+let g:syntastic_python_checkers = ['flake8']
+```
+
+**R**
+Add this line to ~/.vimrc:
+```
+let g:syntastic_enable_r_lintr_checker = 1
 ```
 
 ### NerdCommenter
