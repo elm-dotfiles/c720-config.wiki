@@ -68,4 +68,35 @@ git clone https://github.com/baskerville/bspwm.git
 git clone https://github.com/baskerville/sxhkd.git
 ```
 
+Install bspwm:  
+```
+cd ~/Downloads/bspwm
+make
+sudo make install
+```
 
+Install sxhkd: 
+```
+cd ~/Downloads/sxhkd
+make
+sudo make install
+```
+
+Create default configs
+```
+mkdir ~/.config/bspwm
+cp ~/Downloads/bspwm/examples/bspwmrc ~/.config/bspwm
+chmod +x ~/.config/bspwm/bspwmrc
+mkdir ~/.config/sxhkd
+cp ~/Downloads/bspwm/examples/sxhkdrc ~/.config/sxhkd
+```
+
+Add commands for starting bspwm and sxhkd to xinitrc
+```
+echo '' >> ~/.xinitrc
+echo '# start hotkey daemon' >> ~/.xinitrc
+echo 'sxhkd &' >> ~/.xinitrc
+echo '' >> ~/.xinitrc
+echo '# start window manager' >> ~/.xinitrc
+echo 'exec bspwm' >> ~/.xinitrc
+```
