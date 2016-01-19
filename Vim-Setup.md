@@ -35,11 +35,6 @@ let g:syntastic_check_on_open = 1
 let g:syntastic_check_on_wq = 0
 ```
 
-Add these lines to the bottom for my preferred syntax checkers: 
-```
-" syntastic checkers
-let g:syntastic_Markdown_checkers = ['mdl']
-```
 **SQL**  
 
 Install sqlint:
@@ -101,6 +96,16 @@ sudo npm install json-lint -g
 Add this line to ~/.vimrc:
 ```
 let g:syntastic_json_checkers = ['jsonlint']
+```
+
+**Markdown**  
+Install mdl
+```
+sudo gem install mdl
+```
+Add this line to ~/.vimrc:
+```
+let g:syntastic_markdown_checkers = ['mdl']
 ```
 
 **Python**  
