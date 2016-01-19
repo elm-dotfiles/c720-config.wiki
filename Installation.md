@@ -100,3 +100,73 @@ echo '' >> ~/.xinitrc
 echo '# start window manager' >> ~/.xinitrc
 echo 'exec bspwm' >> ~/.xinitrc
 ```
+
+***
+
+## Installing Bar
+
+Install required packages:  
+```
+sudo apt-get install libxft-dev libx11-xcb-dev libxcb-xtest0-dev
+```
+
+Clone needed repositories: 
+```
+cd ~/Downloads
+git clone https://github.com/baskerville/xdo.git
+git clone https://github.com/baskerville/sutils.git
+git clone https://github.com/baskerville/xtitle.git
+git clone https://github.com/krypt-n/bar.git
+```
+
+Install xdo:  
+```
+cd ~/Downloads/xdo
+make
+sudo make install
+```
+
+Install sutils:
+```
+cd ~/Downloads/sutils
+make
+sudo make install
+```
+
+Install xtitle:
+```
+cd ~/Downloads/xtitle
+make 
+sudo make install
+```
+
+Install bar:
+```
+cd ~/Downloads/bar
+make
+sudo make install
+```
+
+Configure profile with BAR environment variables, add panel script to path:
+```
+echo '' >> ~/.profile
+echo '# bar env vars' >> ~/.profile
+cat ~/Downloads/bspwm/examples/panel/profile >> ~/.profile
+echo '' >> ~/.profile
+echo '# add panel script to path' >> ~/.profile
+echo "export PATH=\$PATH:/home/poco/.config/panel" >> ~/.profile
+```
+
+Copy default panel configs:
+```
+mkdir ~/.config/panel
+cp ~/Downloads/bspwm/examples/panel/panel /home/poco/.config/panel
+cp ~/Downloads/bspwm/examples/panel/panel_bar ~/.config/panel
+cp ~/Downloads/bspwm/examples/panel/panel_colors ~/.config/panel
+chmod +x ~/.config/panel/panel && chmod +x ~/.config/panel/panel_bar
+```
+
+Add line to bspwmrc to start panel:
+```
+echo "panel &" >> ~/.config/bspwm/bspwmrc
+```
