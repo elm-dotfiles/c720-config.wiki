@@ -168,5 +168,37 @@ chmod +x ~/.config/panel/panel && chmod +x ~/.config/panel/panel_bar
 
 Add line to bspwmrc to start panel:
 ```
+echo '' >> ~/.config/bspwm/bspwmrc
 echo "panel &" >> ~/.config/bspwm/bspwmrc
+```
+
+
+***
+
+## Installing application launcher
+
+Install j4-menu-desktop:
+```
+sudo apt-get install cmake g++
+cd ~/Downloads
+git clone https://github.com/enkore/j4-dmenu-desktop.git
+cd j4-dmenu-desktop
+cmake .
+make
+sudo make install
+```
+
+Install rofi:
+```
+sudo apt-add-repository ppa:sj-sr/extra-packages
+sudo apt-get update
+sudo apt-get install rofi
+mkdir ~/.cache
+```
+
+## Other packages/programs
+
+Install nodejs and npm:
+```
+sudo apt-get install nodejs npm nodejs-legacy
 ```
