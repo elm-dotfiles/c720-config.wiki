@@ -24,7 +24,11 @@ NeoBundle 'scrooloose/syntastic'		" syntax checking
 ```
 Add the following lines at the bottom of ~/.vimrc: 
 ```
-" syntastic default config
+" Recommended statusline settings for syntastic
+set statusline+=%#warningmsg#
+set statusline+=%{SyntasticStatuslineFlag()}
+set statusline+=%*
+
 let g:syntastic_always_populate_loc_list = 1
 let g:syntastic_auto_loc_list = 1
 let g:syntastic_check_on_open = 1
@@ -64,7 +68,48 @@ Install flake8:
 sudo pip install flake8
 ```
 
+Open R with `sudo R` and type the following to install the r linter:
+```
+install.packages("lint") #fix this?
+```
+
+### NerdCommenter
+Add the following line to the package section:
+```
+NeoBundle 'scrooloose/nerdcommenter'		" commenting
+```
+
+###  VimFugitive 
+Add the following line to the package section: 
+```
+NeoBundle 'tpope/vim-fugitive'			" improved git
+```
+
+### Vim-Gitgutter
+Add the following line to the package section: 
+```
+NeoBundle 'airblade/vim-gitgutter'		" gitgutter
+``` 
 ***
+
+Add these lines to the bottom: 
+```
+" Set update time
+" Usefule for vim-gitgutter, as default update is 4 seconds
+set updatetime=250
+```
+
+### Airline status
+Add the following line to the package section:  
+```
+NeoBundle 'bling/vim-airline'			" better statusbar
+```
+Add this to the bottom:
+```
+" Needed for airline
+set laststatus=2
+```
+
 
 ## Miscellaneous
 Add the following lines to ~/.vimrc:  
