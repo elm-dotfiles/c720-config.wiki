@@ -119,9 +119,6 @@ let g:syntastic_python_checkers = ['flake8']
 ```
 
 **R**  
-Type this in shell:
-```
-```
 Open R with `sudo R` and do the following:
 ```
 install.packages('devtools',dependencies=TRUE)
@@ -170,10 +167,11 @@ set laststatus=2
 ```
 Do this (following [this guide](https://powerline.readthedocs.org/en/latest/installation/linux.html#font-installation)):
 ```
-mkdir ~/.fonts #if it doesn't exists
-cd ~/.fonts
-wget https://github.com/powerline/powerline/raw/develop/font/PowerlineSymbols.otf
-wget https://github.com/powerline/powerline/raw/develop/font/10-powerline-symbols.conf
+cd ~/Downloads
+git clone https://github.com/powerline/fonts.git
+cd fonts
+./install.sh
+cp -r ~/.local/share/fonts ~/.fonts  #I'd rather have it here, your choice
 ```
 Add this line to ~/.Xresources, replacing the font with your favorite from [here](https://github.com/powerline/fonts):
 ```
