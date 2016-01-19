@@ -53,7 +53,7 @@ Add this line to your ~/.vimrc
 let g:syntastic_sql_checkers = ['sqlint']
 ```
 
-**Javascript**
+**Javascript**  
 Install eslint:
 ```
 sudo npm install eslint -g
@@ -63,7 +63,7 @@ Add this line to ~/.vimrc:
 let g:syntastic_javascript_checkers = ['eslint'] 
 ```
 
-**HTML**
+**HTML**  
 Install jshint:
 ```
 sudo npm install jshint -g
@@ -73,7 +73,7 @@ Add this line to ~/.vimrc:
 let g:syntastic_html_checkers = ['jshint']
 ```
 
-**LESS**
+**LESS**  
 Install LESS:
 ```
 sudo npm install less -g
@@ -83,7 +83,7 @@ Add this line to ~/.vimrc:
 let g:syntastic_LESS_checkers = ['lessc']
 ```
 
-**Jade**
+**Jade**  
 Install jade-lint:
 ```
 sudo npm install jade-lint -g
@@ -93,7 +93,7 @@ Add this line to ~/.vimrc:
 let g:syntastic_jade_checkers = ['jade_lint']
 ```
 
-**JSON**
+**JSON**  
 Install json-lint:
 ```
 sudo npm install json-lint -g
@@ -103,7 +103,7 @@ Add this line to ~/.vimrc:
 let g:syntastic_json_checkers = ['jsonlint']
 ```
 
-**Python**
+**Python**  
 Install flake8:
 ```
 sudo pip install flake8
@@ -113,7 +113,7 @@ Add this line to ~/.vimrc:
 let g:syntastic_python_checkers = ['flake8']
 ```
 
-**R**
+**R**  
 Add this line to ~/.vimrc:
 ```
 let g:syntastic_enable_r_lintr_checker = 1
