@@ -52,3 +52,20 @@ echo 'xrdb merge ~/.Xresources' >> ~/.xinitrc
 ```
 
 
+***
+
+## Installing BSPWM
+
+Install essential packages: 
+```
+sudo apt-get install xcb libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev libxcb-xinerama0-dev libasound2-dev make gcc
+```
+
+Clone needed repositories: 
+```
+cd ~/Downloads
+git clone https://github.com/baskerville/bspwm.git
+git clone https://github.com/baskerville/sxhkd.git
+```
+
+
