@@ -90,7 +90,6 @@ Add the following line to the package section:
 ```
 NeoBundle 'airblade/vim-gitgutter'		" gitgutter
 ``` 
-***
 
 Add these lines to the bottom: 
 ```
