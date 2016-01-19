@@ -106,8 +106,21 @@ NeoBundle 'bling/vim-airline'			" better statusbar
 Add this to the bottom:
 ```
 " Needed for airline
+" Always display the statusline in all windows
 set laststatus=2
 ```
+Do this:
+```
+cd ~/Downloads
+git clone https://github.com/powerline/fonts.git
+cd fonts
+./install.sh
+```
+Add this line to ~/.Xresources, replacing the font with your favorite from [here](https://github.com/powerline/fonts):
+```
+URxvt.font: xft:DejaVu Sans Mono for Powerline:size=11
+```
+
 
 
 ## Miscellaneous
