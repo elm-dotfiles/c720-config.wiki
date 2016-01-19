@@ -207,6 +207,15 @@ mkdir ~/.cache
 
 ***
 
+##Miscellaneous
+
+Set lang environemnt variable:
+```
+echo '' >> ~/.profile
+echo 'set language' >> ~/.profile
+echo 'export LANG=en_US.utf8' >> ~/.profile 
+```
+
 
 ## Other packages/programs
 
