@@ -119,6 +119,14 @@ let g:syntastic_python_checkers = ['flake8']
 ```
 
 **R**  
+Type this in shell:
+```
+```
+Open R with `sudo R` and do the following:
+```
+install.packages('devtools',dependencies=TRUE)
+install_github('https://github.com/jimhester/lintr')
+```
 Add this line to ~/.vimrc:
 ```
 let g:syntastic_enable_r_lintr_checker = 1
