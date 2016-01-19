@@ -101,6 +101,11 @@ echo '# start window manager' >> ~/.xinitrc
 echo 'exec bspwm' >> ~/.xinitrc
 ```
 
+You can also copy my sxhkdrc:
+```
+cd ~/Downloads
+git clone https://github.com/apathinwalking/c720-config.git
+cp ~/Downloads/c720-config/.config/sxhkd/sxhkdrc ~/.config/sxhkd/sxhkdrc
 ***
 
 ## Installing Bar
@@ -196,9 +201,61 @@ sudo apt-get install rofi
 mkdir ~/.cache
 ```
 
+
+***
+
+
 ## Other packages/programs
+
+Install ranger file-manager:
+```
+sudo apt-get install ranger caca-utils highlight atool w3m poppler-utils mediainfo
+```
+Open and close ranger.  
+Then this:
+```
+ranger --copy-config=all
+echo '' >> ~/.profile
+echo '# ranger default text editor' >> ~/.profile
+echo 'export EDITOR="vim"' >> ~/.profile
+```
 
 Install nodejs and npm:
 ```
 sudo apt-get install nodejs npm nodejs-legacy
+```
+
+Update rubygem:
+```
+sudo apt-get install ruby-dev
+sudo gem install rubygems-update
+sudo update_rubygems
+sudo gem update --system
+```
+
+python-pip:  
+```
+sudo apt-get install python-pip
+```
+
+for finding dependencies:
+```
+sudo apt-get install apt-file
+sudo apt-file update
+```
+
+R:
+```
+sudo apt-get install r-base littler
+```
+
+# Login
+exit current session:
+```
+exit
+```
+
+in the crosh terminal:
+```
+sudo enter-chroot -n trusty xiwi xinit
 ```
