@@ -266,6 +266,11 @@ sudo apt-get upgrade
 sudo apt-get install r-base r-base-dev 
 ```
 
+Checkinstall (for easily removing installed programs):
+```
+sudo apt-get install checkinstall
+```
+
 ***
 
 # Login
