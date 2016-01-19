@@ -16,7 +16,7 @@ sudo enter-chroot -n trusty
 
 Once you enter, install various essentials:
 ```
-sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man vim-gtk tmux psmisc
+sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man tmux psmisc
 ```
 
 ***
