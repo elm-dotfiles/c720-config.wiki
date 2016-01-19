@@ -20,4 +20,4 @@ URxvt.boldFont: xft:Roboto Mono Medium:style=bold:pixelsize=12:antialias=true:hi
 URxvt.italicFont: xft:Roboto Mono Medium:style=italic:pixelsize=12:antialias=true:hinting=true
 ```
 
-See  for integrating powerline fonts: 
+See (here)[https://github.com/apathinwalking/c720-config/wiki/Vim-Setup#airline-status] for integrating powerline fonts: 
