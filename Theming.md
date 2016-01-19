@@ -20,4 +20,4 @@ URxvt.boldFont: xft:Roboto Mono Medium:style=bold:pixelsize=12:antialias=true:hi
 URxvt.italicFont: xft:Roboto Mono Medium:style=italic:pixelsize=12:antialias=true:hinting=true
 ```
 
-See [here](#airline-status) for integrating powerline fonts: 
+See [here](Vim-Setup/#airline-status) for integrating powerline fonts: 
