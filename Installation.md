@@ -101,11 +101,12 @@ echo '# start window manager' >> ~/.xinitrc
 echo 'exec bspwm' >> ~/.xinitrc
 ```
 
-You can also copy my sxhkdrc:
+You can also copy my configs, actually you probably should:
 ```
 cd ~/Downloads
 git clone https://github.com/apathinwalking/c720-config.git
 cp ~/Downloads/c720-config/.config/sxhkd/sxhkdrc ~/.config/sxhkd/sxhkdrc
+cp ~/Downloads/c720-config/.config/bspwm/bspwmrc ~/.config/bspwm/bspwmrc
 ```
 
 ***
@@ -250,6 +251,8 @@ R:
 ```
 sudo apt-get install r-base littler
 ```
+
+***
 
 # Login
 exit current session:
