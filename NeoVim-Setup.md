@@ -37,3 +37,12 @@ Create a section in the init.vim for airline-status, and add this line:
 ```
 set laststatus=2		" Allows airline-status to always appear
 ```
+### Powerline fonts
+Install the patched fonts:
+```
+cd ~/Downloads
+git clone https://github.com/powerline/fonts.git
+cd fonts
+./install.sh
+cp -r ~/.local/share/fonts ~/.fonts  #I'd rather have it here, your choice
+```
