@@ -1,4 +1,4 @@
-##Fish
+##Install Fish
 I chose to install fish shell (over bash). 
 Do this to install it:
 ```
@@ -9,4 +9,29 @@ sudo apt-get install fish
 Do this to change it to your default shell:  
 ```
 chsh -s /usr/bin/fish
+```
+
+##Basic Configuration
+Make config directory and file:
+```
+mkdir -p ~/.config/fish
+touch ~/.config/fish/config.fish
+```
+
+Open that file with nvim and add the following lines:
+```
+# add /usr/local/bin to path
+set -g -x PATH /usr/local/bin $PATH
+```
+
+Remove fish greeting
+```
+echo '' >> ~/.config/fish/config.fish
+echo '# remove fish greeting' >> ~/.config/fish/config.fish
+echo "set -g -x fish_greeting ''" >> ~/.config/fish/config.fish
+```
+
+Run this periodically to update completions:
+```
+fish_update_completions
 ```
