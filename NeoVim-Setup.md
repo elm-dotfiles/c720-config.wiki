@@ -27,7 +27,7 @@ call plug#end()
 
 Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug).  
 Install plugins with `:PlugInstall`
-
+***
 ##Plugin: Airline-Status
 Add this line in the plugin section
 ```
@@ -62,3 +62,102 @@ sudo fc-cache -f -v
 You are essentually setting a backup font for when symbols aren't recognized.  
 See [here](https://github.com/powerline/powerline/issues/453) for help.  
 See [here](Theming/#Fonts) for installing corresponding regular fonts.  
+***
+##Plugin: Syntastic
+Add this line to plugin section of init.vim:
+```
+Plug 'scrooloose/syntastic'
+```
+Add a syntastic section to init.vim, and add these lines for default configuration:
+
+###SQL Linter
+Install sqlint:
+```
+sudo gem install rake rspec bundler pg_query
+sudo gem install sqlint
+```
+
+Add this line to your init.vim
+```
+let g:syntastic_sql_checkers = ['sqlint']
+```
+
+###Javascript Linter  
+Install eslint:
+```
+sudo npm install eslint -g
+```
+Add this line to init.vim:
+```
+let g:syntastic_javascript_checkers = ['eslint'] 
+```
+
+###HTML Linter 
+Install jshint:
+```
+sudo npm install jshint -g
+```
+Add this line to init.vim:
+```
+let g:syntastic_html_checkers = ['jshint']
+```
+
+###LESS Linter  
+Install LESS:
+```
+sudo npm install less -g
+```
+Add this line to init.vim:
+```
+let g:syntastic_LESS_checkers = ['lessc']
+```
+
+###Jade Linter 
+Install jade-lint:
+```
+sudo npm install jade-lint -g
+```
+Add this line to init.vim:
+```
+let g:syntastic_jade_checkers = ['jade_lint']
+```
+
+###JSON Linter
+Install json-lint:
+```
+sudo npm install json-lint -g
+```
+Add this line to init.vim:
+```
+let g:syntastic_json_checkers = ['jsonlint']
+```
+###Markdown Linter 
+Install mdl
+```
+sudo gem install mdl
+```
+Add this line to init.vim:
+```
+let g:syntastic_markdown_checkers = ['mdl']
+```
+
+###Python Linter  
+Install flake8:
+```
+sudo pip install flake8
+```
+Add this line to init.vim:
+```
+let g:syntastic_python_checkers = ['flake8']
+```
+
+###R Linter
+Open R with `sudo R` and do the following:
+```
+install.packages('devtools',dependencies=TRUE)
+install_github('https://github.com/jimhester/lintr')
+```
+Add this line to init.vim:
+```
+let g:syntastic_enable_r_lintr_checker = 1
+```
