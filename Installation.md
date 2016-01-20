@@ -65,7 +65,21 @@ echo '# merge and load Xresources' >> ~/.xinitrc
 echo 'xrdb merge ~/.Xresources' >> ~/.xinitrc
 ```
 
-
+Install program to allow modifier key standalone:
+```
+cd ~/Downloads
+sudo apt-get install git gcc make pkg-config libx11-dev libxtst-dev libxi-dev
+git clone https://github.com/alols/xcape
+cd ~/Downloads/xcape
+make
+sudo checkinstall
+```
+Add a line to xinitrc to let left shift act as escape when pressed alone:
+```
+echo '' >> ~/.xinitrc
+echo 'map left shift to esc on standalone' >> ~/.xinitrc
+echo "xcape -e 'Shift_L=Escape'" >> ~/.xinitrc
+```
 ***
 
 ## Installing BSPWM
