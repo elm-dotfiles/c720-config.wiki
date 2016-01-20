@@ -26,7 +26,7 @@ sudo apt-get install git nano rxvt-unicode-256color software-properties-common p
 - man: for viewing manuals
 - tmux: terminal multiplexer, useful for ssh stuff
 - checkinstall: keeps track of software installed with 'make install', allowing easy reverting
-  - replace 'make install' with 'make checkinstall' to do this 
+  - replace 'make install' with 'checkinstall' to do this 
 - apt-file: allows you to find a package containing a certain file/dependency (header,etc) in apt
 - psmisc: killall command  
 Do this:
@@ -86,14 +86,14 @@ Install bspwm:
 ```
 cd ~/Downloads/bspwm
 make
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Install sxhkd: 
 ```
 cd ~/Downloads/sxhkd
 make
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Create default configs
@@ -145,28 +145,28 @@ Install xdo:
 ```
 cd ~/Downloads/xdo
 make
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Install sutils:
 ```
 cd ~/Downloads/sutils
 make
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Install xtitle:
 ```
 cd ~/Downloads/xtitle
 make 
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Install bar:
 ```
 cd ~/Downloads/bar
 make
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Configure profile with BAR environment variables, add panel script to path:
@@ -207,7 +207,7 @@ git clone https://github.com/enkore/j4-dmenu-desktop.git
 cd j4-dmenu-desktop
 cmake .
 make
-sudo make checkinstall
+sudo checkinstall
 ```
 
 Install rofi:
