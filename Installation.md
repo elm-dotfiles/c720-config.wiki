@@ -218,8 +218,17 @@ echo 'export LANG=en_US.utf8' >> ~/.profile
 
 ***
 
+##Shell
+I chose to install fish shell (over bash). 
+Do this to install it:
+```
+sudo apt-add-repository ppa:fish-shell/release-2
+sudo apt-get update
+sudo apt-get install fish
+```
+ 
 ## Other packages/programs
-
+###Ranger
 Install ranger file-manager:
 ```
 sudo apt-get install ranger caca-utils highlight atool w3m poppler-utils mediainfo
@@ -232,12 +241,12 @@ echo '' >> ~/.profile
 echo '# ranger default text editor' >> ~/.profile
 echo 'export EDITOR="vim"' >> ~/.profile
 ```
-
+###Nodejs
 Install nodejs and npm:
 ```
 sudo apt-get install nodejs npm nodejs-legacy
 ```
-
+###Ruby
 Update rubygem:
 ```
 sudo apt-get install ruby-dev
@@ -245,18 +254,12 @@ sudo gem install rubygems-update
 sudo update_rubygems
 sudo gem update --system
 ```
-
+###Python
 python-pip:  
 ```
 sudo apt-get install python-pip
 ```
-
-for finding dependencies:
-```
-sudo apt-get install apt-file
-sudo apt-file update
-```
-
+###R
 R (latest):
 ```
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9  
@@ -265,7 +268,12 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install r-base r-base-dev 
 ```
-
+###Others
+for finding dependencies:
+```
+sudo apt-get install apt-file
+sudo apt-file update
+```
 Checkinstall (for easily removing installed programs):
 ```
 sudo apt-get install checkinstall
