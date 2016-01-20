@@ -1,3 +1,4 @@
 1. [[Installation|Installation]]
-2. [[NeoVim Setup|NeoVim Setup]]
-3. [[Theming|Theming]]
+2. [[Shell|Shell]]
+3. [[NeoVim Setup|NeoVim Setup]]
+4. [[Theming|Theming]]
