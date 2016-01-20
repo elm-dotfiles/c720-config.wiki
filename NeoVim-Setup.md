@@ -18,3 +18,11 @@ Install vim-plug:
 ```
 curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 ```
+
+Add these two lines to the top of ~/.config/nvim/init.vim:
+```
+call plug#begin('~/.vim/plugged')
+call plug#end()
+```
+
+Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug): 
