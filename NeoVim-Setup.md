@@ -33,8 +33,7 @@ Add this line in the plugin section
 ```
 Plug 'bling/vim-airline'
 ```
-Create a section in the init.vim for airline-status.  
-Add this line:
+Create a section in the init.vim for airline-status, and add this line:
 ```
 set laststatus=2		" Allows airline-status to always appear
 ```
