@@ -209,6 +209,7 @@ cd j4-dmenu-desktop
 cmake .
 make
 sudo checkinstall
+#or sudo make install if that doesn't work
 ```
 
 Install rofi:
