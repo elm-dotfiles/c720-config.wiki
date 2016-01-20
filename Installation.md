@@ -233,7 +233,7 @@ Then this:
 ranger --copy-config=all
 echo '' >> ~/.profile
 echo '# ranger default text editor' >> ~/.profile
-echo 'export EDITOR="vim"' >> ~/.profile
+echo 'export EDITOR="nvim"' >> ~/.profile
 ```
 ###Nodejs
 Install nodejs and npm:
@@ -266,11 +266,17 @@ sudo apt-get install r-base r-base-dev
 ***
 ##Miscellaneous
 
-Set lang environemnt variable:
+Set lang/utf-8 stuff:
 ```
 echo '' >> ~/.profile
-echo 'set language' >> ~/.profile
+echo 'set lang/utf-8 stuff' >> ~/.profile
 echo 'export LANG=en_US.utf8' >> ~/.profile 
+echo 'export LC_CTYPE=en_US.UTF-8' >> ~/.profile
+echo 'unset LC_ALL' >> ~/.profile
+```
+Run this to update stuff after: 
+```
+sudo update_rubygems
 ```
 ***
 
