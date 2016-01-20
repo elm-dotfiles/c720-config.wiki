@@ -38,6 +38,10 @@ Create a section in the init.vim for airline-status, and add this line:
 set laststatus=2		" Allows airline-status to always appear
 ```
 ### Powerline fonts
+Add this line to your airline-status section in init.vim:
+```
+let g:airline_powerline_fonts = 1
+```
 Install the patched fonts:
 ```
 cd ~/Downloads
