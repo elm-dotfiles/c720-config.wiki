@@ -286,10 +286,6 @@ echo 'export LANG=en_US.utf8' >> ~/.profile
 echo 'export LC_CTYPE=en_US.UTF-8' >> ~/.profile
 echo 'unset LC_ALL' >> ~/.profile
 ```
-Run this to update stuff after: 
-```
-sudo update_rubygems
-```
 ### Setup Git Repository:
 Initialize a new repository on github (c720-config)
 Now log back in. Setup git repository:
