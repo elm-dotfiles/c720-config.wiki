@@ -203,19 +203,6 @@ sudo apt-get update
 sudo apt-get install rofi
 mkdir ~/.cache
 ```
-
-
-***
-
-##Miscellaneous
-
-Set lang environemnt variable:
-```
-echo '' >> ~/.profile
-echo 'set language' >> ~/.profile
-echo 'export LANG=en_US.utf8' >> ~/.profile 
-```
-
 ***
 
 ##Shell
@@ -226,7 +213,7 @@ sudo apt-add-repository ppa:fish-shell/release-2
 sudo apt-get update
 sudo apt-get install fish
 ```
- 
+***
 ## Other packages/programs
 ###Ranger
 Install ranger file-manager:
@@ -278,8 +265,17 @@ Checkinstall (for easily removing installed programs):
 ```
 sudo apt-get install checkinstall
 ```
-
 ***
+##Miscellaneous
+
+Set lang environemnt variable:
+```
+echo '' >> ~/.profile
+echo 'set language' >> ~/.profile
+echo 'export LANG=en_US.utf8' >> ~/.profile 
+```
+***
+
 
 # Login
 exit current session:
