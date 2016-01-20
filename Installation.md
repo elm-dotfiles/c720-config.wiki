@@ -121,6 +121,7 @@ cd ~/Downloads
 git clone https://github.com/apathinwalking/c720-config.git
 cp ~/Downloads/c720-config/.config/sxhkd/sxhkdrc ~/.config/sxhkd/sxhkdrc
 cp ~/Downloads/c720-config/.config/bspwm/bspwmrc ~/.config/bspwm/bspwmrc
+chmod +x ~/.config/bspwm/bspwmrc
 ```
 
 ***
