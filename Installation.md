@@ -16,9 +16,17 @@ sudo enter-chroot -n trusty
 
 Once you enter, install various essentials:
 ```
-sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man tmux psmisc
+sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man tmux checkinstall apt-file psmisc
 ```
-
+- git: duh
+- nano: backup text editor for when something goes wrong
+- rxvt-unicode-256color: a simple terminal with 256 color theming
+- software properties common/python-software properties for more apt stuff
+- man: for viewing manuals
+- tmux: terminal multiplexer, useful for ssh stuff
+- checkinstall: keeps track of software installed with sudo make install, allowing easy reverting
+- apt-file: allows you to find a package containing a certain file/dependency (header,etc) in apt
+- psmisc: killall command
 ***
 
 ##Keyboard Setup
@@ -247,15 +255,6 @@ sudo apt-get upgrade
 sudo apt-get install r-base r-base-dev 
 ```
 ###Others
-for finding dependencies:
-```
-sudo apt-get install apt-file
-sudo apt-file update
-```
-Checkinstall (for easily removing installed programs):
-```
-sudo apt-get install checkinstall
-```
 ***
 ##Miscellaneous
 
