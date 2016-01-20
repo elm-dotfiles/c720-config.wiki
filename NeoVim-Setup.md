@@ -25,4 +25,8 @@ call plug#begin('~/.vim/plugged')
 call plug#end()
 ```
 
-Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug): 
+Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug).  
+Install plugins with `:PlugInstall`
+
+##Plugin: Airline-Status
+Add this line in the 
