@@ -127,15 +127,6 @@ echo '# start window manager' >> ~/.xinitrc
 echo 'exec bspwm' >> ~/.xinitrc
 ```
 
-You can also copy my configs, actually you probably should:
-```
-cd ~/Downloads
-git clone https://github.com/apathinwalking/c720-config.git
-cp ~/Downloads/c720-config/.config/sxhkd/sxhkdrc ~/.config/sxhkd/sxhkdrc
-cp ~/Downloads/c720-config/.config/bspwm/bspwmrc ~/.config/bspwm/bspwmrc
-chmod +x ~/.config/bspwm/bspwmrc
-```
-
 ***
 
 ## Installing Bar
@@ -302,6 +293,17 @@ git commit -m "first commit"
 git remote add origin https://github.com/apathinwalking/c720-config
 git push -u origin master
 ```
+
+
+You can also copy my bspwm/sxhkd configs, actually you probably should:
+```
+cd ~/Downloads
+git clone https://github.com/apathinwalking/c720-config.git
+cp ~/Downloads/c720-config/.config/sxhkd/sxhkdrc ~/.config/sxhkd/sxhkdrc
+cp ~/Downloads/c720-config/.config/bspwm/bspwmrc ~/.config/bspwm/bspwmrc
+chmod +x ~/.config/bspwm/bspwmrc
+```
+
 ***
 
 
