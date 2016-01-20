@@ -29,4 +29,12 @@ Plugins are added between these lines using the syntax described [here](https://
 Install plugins with `:PlugInstall`
 
 ##Plugin: Airline-Status
-Add this line in the 
+Add this line in the plugin section
+```
+Plug 'bling/vim-airline'
+```
+Create a section in the init.vim for airline-status.  
+Add this line:
+```
+set laststatus=2		" Allows airline-status to always appear
+```
