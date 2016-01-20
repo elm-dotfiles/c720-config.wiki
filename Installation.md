@@ -281,7 +281,7 @@ sudo apt-get install r-base r-base-dev
 ###Set lang/utf-8 stuff:
 ```
 echo '' >> ~/.profile
-echo 'set lang/utf-8 stuff' >> ~/.profile
+echo '# set lang/utf-8 stuff' >> ~/.profile
 echo 'export LANG=en_US.utf8' >> ~/.profile 
 echo 'export LC_CTYPE=en_US.UTF-8' >> ~/.profile
 echo 'unset LC_ALL' >> ~/.profile
