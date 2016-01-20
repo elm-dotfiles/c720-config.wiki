@@ -1,6 +1,13 @@
 # Theming
 Getting colors, fonts, etc.
 
+## Urxvt
+Remove the scrollbar by adding these lines to your .Xresources
+```
+! URxvt no scrollbar
+URxvt.scrollBar: false
+```
+***
 ## Fonts
 Download and extract some fonts from [here](http://google.com/fonts).  
 Do this:
