@@ -59,7 +59,7 @@ sudo checkinstall
 Add a line to xinitrc to let left shift act as escape when pressed alone:
 ```
 echo '' >> ~/.xinitrc
-echo 'map left shift to esc on standalone' >> ~/.xinitrc
+echo '# map left shift to esc on standalone' >> ~/.xinitrc
 echo "xcape -e 'Shift_L=Escape'" >> ~/.xinitrc
 ```
 Do the following to allow urxvt to accept copy and paste (ctrl+shift+c / ctrl+shift+v):  
