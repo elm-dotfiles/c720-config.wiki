@@ -161,3 +161,22 @@ Add this line to init.vim:
 ```
 let g:syntastic_enable_r_lintr_checker = 1
 ```
+***
+##Plugin: Vim-Fugitive 
+Add the following line to the package section of init.vim: 
+```
+Plug 'tpope/vim-fugitive'
+```
+***
+##Plugin: Vim-Gitgutter
+Add the following line to the package section of init.vim: 
+```
+Plug 'airblade/vim-gitgutter'
+``` 
+
+Add these lines to init.vim: 
+```
+" Set update time
+" Usefule for vim-gitgutter, as default update is 4 seconds
+set updatetime=250
+```
