@@ -180,3 +180,15 @@ Add these lines to init.vim:
 " Usefule for vim-gitgutter, as default update is 4 seconds
 set updatetime=250
 ```
+***
+##Plugin: NerdCommenter
+Add the following line to the package section of init.vim:
+```
+Plug 'scrooloose/nerdcommenter'
+```
+***
+## Miscellaneous
+Add the following lines to init.vim:  
+- `let mapleader = ","` to change the mapleader to ,  
+- `set number` to add line numbers
+***
