@@ -14,7 +14,8 @@ Enter the chroot:
 sudo enter-chroot -n trusty
 ```
 
-Once you enter, install various essentials:
+##Essential Packages:
+Run this command:
 ```
 sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man tmux checkinstall apt-file psmisc
 ```
