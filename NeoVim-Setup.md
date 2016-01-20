@@ -46,3 +46,10 @@ cd fonts
 ./install.sh
 cp -r ~/.local/share/fonts ~/.fonts  #I'd rather have it here, your choice
 ```
+Add/modify this line to ~/.Xresources, replacing the font with your favorite from [here](https://github.com/powerline/fonts):
+```
+URxvt.font: xft:Roboto Mono Medium:pixelsize=12:antialias=true:hinting=true,xft:Roboto Mono Medium for Powerline:pixelsize=12:antialias=true:hinting=true
+```
+You are essentually setting a backup font for when symbols aren't recognized.  
+See [here](https://github.com/powerline/powerline/issues/453) for help.  
+See [here](Theming/#Fonts) for installing corresponding regular fonts.  
