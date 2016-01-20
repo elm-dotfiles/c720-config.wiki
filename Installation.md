@@ -28,7 +28,7 @@ sudo apt-get install git nano rxvt-unicode-256color software-properties-common p
 - checkinstall: keeps track of software installed with 'make install', allowing easy reverting
   - replace 'make install' with 'make checkinstall' to do this 
 - apt-file: allows you to find a package containing a certain file/dependency (header,etc) in apt
-- psmisc: killall command
+- psmisc: killall command  
 Do this:
 ```
 sudo apt-file update
