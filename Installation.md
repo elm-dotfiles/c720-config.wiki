@@ -266,7 +266,7 @@ sudo apt-get install r-base r-base-dev
 ***
 ##Miscellaneous
 
-Set lang/utf-8 stuff:
+###Set lang/utf-8 stuff:
 ```
 echo '' >> ~/.profile
 echo 'set lang/utf-8 stuff' >> ~/.profile
@@ -278,6 +278,22 @@ Run this to update stuff after:
 ```
 sudo update_rubygems
 ```
+### Setup Git Repository:
+Initialize a new repository on github (c720-config)
+Now log back in. Setup git repository:
+```
+cd ~
+git init
+```
+
+I copied this readme to the ~ directory.
+```
+git add README.md
+#...Add everything else...
+git commit -m "first commit"
+git remote add origin https://github.com/apathinwalking/c720-config
+git push -u origin master
+```
 ***
 
 
@@ -286,8 +302,11 @@ exit current session:
 ```
 exit
 ```
-
-in the crosh terminal:
+Backup changes: 
+```
+sudo edit-chroot -f /media/removable/USB\ Drive/chroot-backups/ -b trusty
+```
+To log in with xiwi, type this in the crosh terminal:
 ```
 sudo enter-chroot -n trusty xiwi xinit
 ```
