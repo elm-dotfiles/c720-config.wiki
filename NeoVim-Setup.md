@@ -1,5 +1,5 @@
-#Vim configuration
-Here I explain every step of my vim setup.  
+#NVim configuration
+Here I explain every step of my nvim setup.  
 
 ## NeoVim
 I chose to use neovim. Follow these steps to install it:
