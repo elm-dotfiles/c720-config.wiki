@@ -209,6 +209,15 @@ autocmd FileType fish setlocal foldmethod=expr
 ```
 Note that vim-fish adds a syntastic linter.  
 ***
+## Plugin: Vim-css-color
+Add this line to your plugin section:
+```
+Plug 'ap/vim-css-color'
+```
+Add this line to make sure that the update time is not messed with:
+```
+let g:cssColorVimDoNotMessMyUpdatetime = 1
+```
 ## Miscellaneous
 Add the following lines to init.vim:  
 - `let mapleader = ","` to change the mapleader to ,  
