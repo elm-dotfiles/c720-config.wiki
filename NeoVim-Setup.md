@@ -193,5 +193,6 @@ Add the following lines to init.vim:
 - `let mapleader = ","` to change the mapleader to ,  
 - `set number` to add line numbers
 - `set relativenumber` for relative line numbers
+  - Note, that when number and relative number are enabled, every line but the current line is relative
 - `set cursorline` to highlight current line
 ***
