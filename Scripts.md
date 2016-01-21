@@ -16,13 +16,15 @@ while true
 	set -x NEXT (xdpyinfo  | grep 'dimensions:')
 	# if PREV resolution != NEXT resolution reload panel
 	if [ $PREV != $NEXT ]
-		pkill -9 panel
+		# need to kill both of these processes to get it to work
+		kill -9 (pgrep -x 'panel')
+		kill -9 (pgrep -x 'panel_bar')
 		panel &
 	end
 	# PREV = NEXT
 	set -x PREV $NEXT
 	# Wait 1 second
-	sleep 2
+	sleep 1
 end
 ```
 Add this to ~/.config/panel/panel_reloader  
