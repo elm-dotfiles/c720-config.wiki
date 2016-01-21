@@ -51,6 +51,7 @@ git clone https://github.com/chriskempson/base16-xresources.git
 Add a line to your ~/.Xresources like so (replacing with your favorite theme, and poco with your username):
 ```
 #include "/home/poco/.config/theme/base16-xresources/base16-flat.dark.256.xresources"
+```
 ### Shell:
 Do this:
 ```
