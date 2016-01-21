@@ -1,6 +1,16 @@
 # Theming
 Getting colors, fonts, etc.
 
+## Background color:
+Install hsetroot
+```
+sudo apt-get install hsetroot
+```
+Add this line to your ~/.xinitrc (replacing with your favorite color):
+```
+hsetroot -solid "#2C3E50" &
+```
+***
 ## Urxvt
 Remove the scrollbar by adding these lines to your .Xresources
 ```
@@ -28,3 +38,37 @@ URxvt.italicFont: xft:Roboto Mono Medium:style=italic:pixelsize=12:antialias=tru
 ```
 
 See [here](Vim-Setup/#airline-status) for integrating powerline fonts: 
+***
+## Colors:
+I use base16 for everything. 
+### Urxvt:
+Do this:
+```
+mkdir -p ~/.config/theme
+cd ~/.config/theme
+git clone https://github.com/chriskempson/base16-xresources.git
+```
+Add a line to your ~/.Xresources like so (replacing with your favorite theme, and poco with your username):
+```
+#include "/home/poco/.config/theme/base16-xresources/base16-flat.dark.256.xresources"
+### Shell:
+Do this:
+```
+git clone https://github.com/chriskempson/base16-shell.git ~/.config/theme/base16-shell
+```
+Add this line to your ~/.config/fish/config.fish (replacing with favorite color scheme):
+```
+eval sh $HOME/.config/theme/base16-shell/base16-flat.dark.sh
+```
+### NeoVim:
+Add this line to your packages section of init.vim:
+```
+Plug 'chriskempson/base16-vim'
+```
+Add these line to init.vim (replace with favorite dark/light color scheme):
+```
+set t_Co=256
+set background=dark
+let base16colorspace=256
+colorscheme base16-flat
+```
