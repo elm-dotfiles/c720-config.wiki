@@ -26,8 +26,13 @@ while true
 end
 ```
 Add this to ~/.config/panel/panel_reloader  
+Run this:
+```
+chmod +x ~/.config/panel/panel_reloader
+```
 Add this line to bspwmrc:
 ```
 panel_reloader &
 ```
+***
 Just make sure that the panel path is in your PATH env variable.
