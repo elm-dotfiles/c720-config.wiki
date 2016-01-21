@@ -187,8 +187,11 @@ Add the following line to the package section of init.vim:
 Plug 'scrooloose/nerdcommenter'
 ```
 ***
+##Plugin: 
 ## Miscellaneous
 Add the following lines to init.vim:  
 - `let mapleader = ","` to change the mapleader to ,  
 - `set number` to add line numbers
+- `set relativenumber` for relative line numbers
+- `set cursorline` to highlight current line
 ***
