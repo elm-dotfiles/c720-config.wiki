@@ -3,7 +3,7 @@ scripts I wrote for various purposes
 ## BSPWM Panel Resize
 I wrote a fish shell script to check every second for a resolution resize:
 ```
-#/bin/fish
+#!/usr/bin/fish
 
 # This script determines if there was a resolution change
 # It checks the resolution every second
