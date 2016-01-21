@@ -65,7 +65,7 @@ Add this line to your packages section of init.vim:
 ```
 Plug 'chriskempson/base16-vim'
 ```
-Add these line to init.vim (replace with favorite dark/light color scheme):
+Add these line to init.vim (replace with favorite dark/light color scheme):  
 ```
 set t_Co=256
 set background=dark
