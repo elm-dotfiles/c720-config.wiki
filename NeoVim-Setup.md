@@ -196,6 +196,19 @@ Add this line to your plugin section:
 ```
 Plug 'dag/vim-fish'
 ```
+Make sure these are in your init.vim: 
+```
+syntax enable
+filetype plugin indent on
+```
+Add these commands to init.vim:
+```
+autocmd FileType fish compiler fish
+autocmd FileType fish setlocal textwidth=79
+autocmd FileType fish setlocal foldmethod=expr
+```
+Note that vim-fish adds a syntastic linter.  
+***
 ## Miscellaneous
 Add the following lines to init.vim:  
 - `let mapleader = ","` to change the mapleader to ,  
