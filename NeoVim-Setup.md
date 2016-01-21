@@ -154,7 +154,7 @@ let g:syntastic_python_checkers = ['flake8']
 ###R Linter
 Dependency:
 ```
-sudo apt-get install libcurl
+sudo apt-get install apt-get install libcurl4-gnutls-dev
 ```
 Open R with `sudo R` and do the following:
 ```
