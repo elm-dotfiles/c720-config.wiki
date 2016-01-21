@@ -152,6 +152,10 @@ let g:syntastic_python_checkers = ['flake8']
 ```
 
 ###R Linter
+Dependency:
+```
+sudo apt-get install libcurl
+```
 Open R with `sudo R` and do the following:
 ```
 install.packages('devtools',dependencies=TRUE)
@@ -194,5 +198,5 @@ Add the following lines to init.vim:
 - `set number` to add line numbers
 - `set relativenumber` for relative line numbers
   - Note, that when number and relative number are enabled, every line but the current line is relative
-- `set cursorline` to highlight current line
+- ~~`set cursorline` to highlight current line~~
 ***
