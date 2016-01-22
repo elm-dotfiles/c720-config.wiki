@@ -75,8 +75,24 @@ let base16colorspace=256
 colorscheme base16-flat
 ```
 ***
+## Bspwmrc
+I added a variable to ~/.profile for the window padding, so that scripts can access this var
+```
+# bspwm config vars
+BSPWM_PAD="12"
+```
+Then I had to substitute the line in bspwmrc to reference that var:
+```
+bspc config window_gap		 $BSPWM_PAD
+```
 ## Panel
 Change the font line in ~/.profile:
 ```
 PANEL_FONT="Roboto Mono:size=10"
+```
+In ~.config/panel/panel, I added two lines to get the current resolution:
+XRES=xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *\([0-9]*\)x[0-9]* pixels.*/\1/p | sed 's/ //g'
+
+#get yres
+YRES=`xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *[0-9]*x\([0-9]*\) pixels.*/\1/p' | sed 's/ //g`
 ```
