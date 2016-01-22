@@ -37,8 +37,11 @@ fish_update_completions
 ```
 ***
 ## Aliases
-Add these lines to the config.fish
-For killing all tmux sessions: 
+For x and y resoltion:
 ```
-alias killall-tmux-sessions "tmux ls | grep : | cut -d. -f1 | awk '{print substr($1, 0, length($1)-1)}' | xargs kill"
+# x resolution
+alias xresolution "xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *\([0-9]*\)x[0-9]* pixels.*/\1/p' | sed 's/ //g'"
+# y resolution
+alias yresolution "xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *[0-9]*x\([0-9]*\) pixels.*/\1/p' | sed 's/ //g'"
 ```
+***
