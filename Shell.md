@@ -35,3 +35,10 @@ Run this periodically to update completions:
 ```
 fish_update_completions
 ```
+***
+## Aliases
+Add these lines to the config.fish
+For killing all tmux sessions: 
+```
+alias killall-tmux-sessions "tmux ls | grep : | cut -d. -f1 | awk '{print substr($1, 0, length($1)-1)}' | xargs kill"
+```
