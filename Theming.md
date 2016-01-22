@@ -86,13 +86,34 @@ Then I had to substitute the line in bspwmrc to reference that var:
 bspc config window_gap		 $BSPWM_PAD
 ```
 ## Panel
+### Font
 Change the font line in ~/.profile:
 ```
 PANEL_FONT="Roboto Mono:size=10"
 ```
-In ~.config/panel/panel, I added two lines to get the current resolution:
-XRES=xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *\([0-9]*\)x[0-9]* pixels.*/\1/p | sed 's/ //g'
-
-#get yres
-YRES=`xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *[0-9]*x\([0-9]*\) pixels.*/\1/p' | sed 's/ //g`
+### Adding panel padding
+In ~.config/panel/panel, I added a lines to get the current x resolution:
 ```
+XRES=`xdpyinfo  | grep 'dimensions:' | sed -n -e 's/dimensions: *\([0-9]*\)x[0-9]* pixels.*/\1/p' | sed 's/ //g'`
+```
+The panel width should be the xres - bspwm padding*2
+```
+PANELW=$(( XRES - $((BSPWM_PAD * 2)) ))
+```
+Edit the padding line to look like this, so that extra padding is added to the top:
+```
+bspc config top_padding $(( PANEL_HEIGHT + BSPWM_PAD ))
+```
+
+Set a variable for the lemonbar geometry options:
+```
+BAR_GEO="$PANELW"x"$PANEL_HEIGHT"+"$BSPWM_PAD"+"$BSPWM_PAD"
+```
+
+Edit the -g option part of the line calling lemonbar/bar to look like this:
+```
+panel_bar < "$PANEL_FIFO" | lemonbar -a 32 -n "$PANEL_WM_NAME" -g x$BAR_GEO -f "$PANEL_FONT" -F "$COLOR_DEFAULT_FG" -B "$COLOR_DEFAULT_BG" | sh &
+```
+### Misc
+Reference the script in the scripts wiki section for reloading panel on resolution resize.
+***
