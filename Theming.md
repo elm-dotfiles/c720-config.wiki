@@ -74,3 +74,9 @@ set background=dark
 let base16colorspace=256
 colorscheme base16-flat
 ```
+***
+## Panel
+Change the font line in ~/.profile:
+```
+PANEL_FONT="Roboto Mono:size=10"
+```
