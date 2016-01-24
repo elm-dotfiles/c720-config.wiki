@@ -19,6 +19,7 @@ while true
 		# need to kill both of these processes to get it to work
 		kill -9 (pgrep -x 'panel')
 		kill -9 (pgrep -x 'panel_bar')
+                kill -9 (pgrep -x 'lemonbar')
 		panel &
 	end
 	# PREV = NEXT
@@ -32,7 +33,7 @@ Run this:
 ```
 chmod +x ~/.config/panel/panel_reloader
 ```
-Add this line to bspwmrc:
+Add this line to panel script, right below the line calling lemonbar:
 ```
 panel_reloader &
 ```
