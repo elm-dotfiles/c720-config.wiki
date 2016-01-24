@@ -89,7 +89,7 @@ bspc config window_gap		 $BSPWM_PAD
 ### Font
 Change the font line in ~/.profile:
 ```
-PANEL_FONT="Roboto Mono:size=10"
+"PANEL_FONT=Roboto Mono:pixelsize=12:antialias=true:hinting=true,"
 ```
 ### Adding panel padding
 In ~.config/panel/panel, I added a lines to get the current x resolution:
@@ -117,3 +117,14 @@ panel_bar < "$PANEL_FIFO" | lemonbar -a 32 -n "$PANEL_WM_NAME" -g x$BAR_GEO -f "
 ### Misc
 Reference the script in the scripts wiki section for reloading panel on resolution resize.
 ***
+## TMUX
+Do this:  
+```
+cd ~/.config/theme
+wget https://raw.githubusercontent.com/gchiam/gchiam-dotfiles/master/.tmux-theme-base16.conf
+mv .tmux-theme-base16.conf tmux-theme-base16.conf
+```
+Now add this line to .tmux.conf:
+```
+source ~/.config/theme/tmux-theme-base16.conf
+```
