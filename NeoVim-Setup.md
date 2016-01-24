@@ -227,5 +227,6 @@ Add the following lines to init.vim:
 - `set cursorline` to highlight current line  
 - `syntax enable` enable syntax highlighting
 - `filetype plugin indent on` turn on (if not on) filetype detection, indent scripts, filetype plugins 
+- `set timeoutlen=1000 ttimeoutlen=0` see [here](http://www.johnhawthorn.com/2012/09/vi-escape-delays/)
 ***
 
