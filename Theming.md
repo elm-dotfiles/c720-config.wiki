@@ -64,7 +64,7 @@ Do this:
 ```
 git clone https://github.com/chriskempson/base16-shell.git ~/.config/theme/base16-shell
 ```
-Add this line to your ~/.config/fish/config.fish (replacing with favorite color scheme):
+Add these lines to your ~/.config/fish/config.fish (replacing with favorite color scheme):
 ```
 eval sh $HOME/.config/theme/base16-shell/base16-flat.dark.sh
 ```
