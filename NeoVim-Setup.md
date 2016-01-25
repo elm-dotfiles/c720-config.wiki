@@ -221,6 +221,13 @@ autocmd FileType fish setlocal foldmethod=expr
 ```
 Note that vim-fish adds a syntastic linter.  
 ***
+
+## Vim-Javascript
+Add this line to init.vim
+```
+Plug 'pangloss/vim-javascript'
+```
+
 ## Miscellaneous
 Add the following lines to init.vim:  
 - `let mapleader = ","` to change the mapleader to ,  
