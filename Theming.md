@@ -1,6 +1,13 @@
 # Theming
 Getting colors, fonts, etc.
+## Useful tools:
 
+### Color tests:
+Do this:
+```
+sudo apt-get install colortest
+```
+***
 ## Background color:
 Install hsetroot
 ```
