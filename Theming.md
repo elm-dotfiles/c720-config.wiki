@@ -68,6 +68,24 @@ Add these lines to your ~/.config/fish/config.fish (replacing with favorite colo
 ```
 eval sh $HOME/.config/theme/base16-shell/base16-flat.dark.sh
 ```
+Add these lines to color the prompt (taken from [here](https://gist.github.com/JoshAntBrown/bad905396f28446bb659))  
+```
+set -g fish_color_normal      base0
+set -g fish_color_command     base0
+set -g fish_color_quote       cyan
+set -g fish_color_redirection base0
+set -g fish_color_end         base0
+set -g fish_color_error       red
+set -g fish_color_param       blue
+set -g fish_color_comment     base01
+set -g fish_color_match       cyan
+set -g fish_color_search_match "--background=$base02"
+set -g fish_color_operator    orange
+set -g fish_color_escape      cyan
+set -g fish_color_hostname    cyan
+set -g fish_color_cwd         yellow
+set -g fish_color_git         green
+```
 ### NeoVim:
 Add this line to your packages section of init.vim:
 ```
