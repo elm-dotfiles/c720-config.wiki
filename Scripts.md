@@ -1,6 +1,9 @@
 # Scripts
+
 scripts I wrote for various purposes
+
 ## BSPWM Panel Resize
+
 I wrote a fish shell script to check every second for a resolution resize:
 ```
 #!/usr/bin/fish
@@ -33,7 +36,7 @@ Run this:
 ```
 chmod +x ~/.config/panel/panel_reloader
 ```
-Add this line to panel script, right below the line calling lemonbar:
+Add this line to bspwmrc:
 ```
 panel_reloader &
 ```
