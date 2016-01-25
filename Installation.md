@@ -277,6 +277,14 @@ echo 'export LANG=en_US.utf8' >> ~/.profile
 echo 'export LC_CTYPE=en_US.UTF-8' >> ~/.profile
 echo 'unset LC_ALL' >> ~/.profile
 ```
+
+### Git configuration:
+
+Do this to hold credentials for two hours:
+```
+git config --global credential.helper 'cache --timeout 7200'
+```
+
 ### Setup Git Repository:
 Initialize a new repository on github (c720-config)
 Now log back in. Setup git repository:
