@@ -1,7 +1,9 @@
 #NVim configuration
+
 Here I explain every step of my nvim setup.  
 
 ## NeoVim
+
 I chose to use neovim. Follow these steps to install it:
 ```
 sudo add-apt-repository ppa:neovim-ppa/unstable
@@ -13,7 +15,9 @@ Create a config file:
 touch ~/.config/nvim/init.vim
 ```
 ***
+
 ## Vim-plug
+
 Install vim-plug:
 ```
 curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
@@ -28,7 +32,9 @@ call plug#end()
 Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug).  
 Install plugins with `:PlugInstall`
 ***
+
 ##Plugin: Airline-Status
+
 Add this line in the plugin section
 ```
 Plug 'bling/vim-airline'
@@ -37,7 +43,9 @@ Create a section in the init.vim for airline-status, and add this line:
 ```
 set laststatus=2		" Allows airline-status to always appear
 ```
+
 ### Powerline fonts
+
 Add this line to your airline-status section in init.vim:
 ```
 let g:airline_powerline_fonts = 1
@@ -63,7 +71,9 @@ You are essentually setting a backup font for when symbols aren't recognized.
 See [here](https://github.com/powerline/powerline/issues/453) for help.  
 See [here](Theming/#Fonts) for installing corresponding regular fonts.  
 ***
+
 ##Plugin: Syntastic
+
 Add this line to plugin section of init.vim:
 ```
 Plug 'scrooloose/syntastic'
@@ -71,6 +81,7 @@ Plug 'scrooloose/syntastic'
 Add a syntastic section to init.vim, and add these lines for default configuration:
 
 ###SQL Linter
+
 Install sqlint:
 ```
 sudo gem install rake rspec bundler pg_query
@@ -83,6 +94,7 @@ let g:syntastic_sql_checkers = ['sqlint']
 ```
 
 ###Javascript Linter  
+
 Install eslint:
 ```
 sudo npm install eslint -g
@@ -209,15 +221,6 @@ autocmd FileType fish setlocal foldmethod=expr
 ```
 Note that vim-fish adds a syntastic linter.  
 ***
-## Plugin: Vim-css-color
-Add this line to your plugin section:
-```
-Plug 'ap/vim-css-color'
-```
-Add this line to make sure that the update time is not messed with:
-```
-let g:cssColorVimDoNotMessMyUpdatetime = 1
-```
 ## Miscellaneous
 Add the following lines to init.vim:  
 - `let mapleader = ","` to change the mapleader to ,  
