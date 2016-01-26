@@ -223,12 +223,22 @@ Note that vim-fish adds a syntastic linter.
 ***
 
 ## Vim-Javascript
+
 Add this line to init.vim
+
 ```
 Plug 'pangloss/vim-javascript'
 ```
+***
+
+## Keybindings
+
+Add these to the init.vim:  
+- `nmap <space> zz` to map space to centering the current line
+***
 
 ## Miscellaneous
+
 Add the following lines to init.vim:  
 - `let mapleader = ","` to change the mapleader to ,  
 - `set number` to add line numbers
