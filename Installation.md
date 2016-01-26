@@ -1,8 +1,14 @@
+
 # Installing
-This is a guide to installing and configuring my minimalist setup for an Acer C720 chromebook with crouton, and Ubuntu Trusty Tahr. It uses bspwm as the window manager.
+
+This is a guide to installing and configuring my minimalist setup for an Acer 
+C720 chromebook with crouton, and Ubuntu Trusty Tahr.
+It uses bspwm as the window manager.
 
 ## The Basics
+
 Install ubuntu "trusty" with just xorg, xiwi, and keyboard packages:
+
 ```
 sudo sh ~/Downloads/crouton -t xorg -r trusty
 sudo sh ~/Downloads/crouton -u -n trusty -t xiwi
@@ -10,15 +16,19 @@ sudo sh ~/Downloads/crouton -u -n trusty -t keyboard
 ```
 
 Enter the chroot:
+
 ```
 sudo enter-chroot -n trusty
 ```
 
 ##Essential Packages:
+
 Run this command:
+
 ```
 sudo apt-get install git nano rxvt-unicode-256color software-properties-common python-software-properties man tmux checkinstall apt-file psmisc
 ```
+
 - git: duh
 - nano: backup text editor for when something goes wrong
 - rxvt-unicode-256color: a simple terminal with 256 color theming
@@ -243,7 +253,9 @@ Install nodejs and npm:
 ```
 sudo apt-get install nodejs npm nodejs-legacy
 ```
+
 ###Ruby
+
 Update rubygem:
 ```
 sudo apt-get install ruby-dev
@@ -251,12 +263,16 @@ sudo gem install rubygems-update
 sudo update_rubygems
 sudo gem update --system
 ```
+
 ###Python
+
 python-pip:  
 ```
 sudo apt-get install python-pip
 ```
+
 ###R
+
 R (latest):
 ```
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9  
@@ -265,7 +281,15 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install r-base r-base-dev 
 ```
+
+###Chrome Web Browser
+
+```
+sudo apt-get install chromium-browser
+```
+
 ###Others
+
 ***
 ##Miscellaneous
 
