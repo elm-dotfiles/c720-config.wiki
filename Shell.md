@@ -6,11 +6,11 @@ sudo apt-add-repository ppa:fish-shell/release-2
 sudo apt-get update
 sudo apt-get install fish
 ```
-Do this to change it to your default shell:  
+~~ Do this to change it to your default shell:  
 ```
-chsh -s /usr/bin/fish
+~~ chsh -s /usr/bin/fish
 ```
-
+Actually, I don't change the default shell,but just have my keyboard shortcuts to launch urxt with fish
 ##Basic Configuration
 Make config directory and file:
 ```
