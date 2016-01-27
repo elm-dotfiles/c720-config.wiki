@@ -229,6 +229,13 @@ Add this line to init.vim
 ```
 Plug 'pangloss/vim-javascript'
 ```
+
+## Vim-Markdown Preview
+
+Add this line to init.vim
+```
+Plug '
+```
 ***
 
 ## Keybindings
@@ -248,5 +255,6 @@ Add the following lines to init.vim:
 - `syntax enable` enable syntax highlighting
 - `filetype plugin indent on` turn on (if not on) filetype detection, indent scripts, filetype plugins 
 - `set timeoutlen=1000 ttimeoutlen=0` see [here](http://www.johnhawthorn.com/2012/09/vi-escape-delays/)
+- `autocmd BufNewFile,BufReadPost *.md set filetype=markdown` set .md file to be interpreted as markdown
+- `let g:markdown_fenced_languages = ['html', 'python', 'bash=sh', 'javascript', 'fish' ]` set fenced code block syntax languages
 ***
-
