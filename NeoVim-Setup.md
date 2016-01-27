@@ -14,7 +14,7 @@ Create a config file:
 ```
 touch ~/.config/nvim/init.vim
 ```
-***
+- - - 
 
 ## Vim-plug
 
@@ -31,7 +31,7 @@ call plug#end()
 
 Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug).  
 Install plugins with `:PlugInstall`
-***
+- - -
 
 ##Plugin: Airline-Status
 
@@ -70,7 +70,7 @@ sudo fc-cache -f -v
 You are essentually setting a backup font for when symbols aren't recognized.  
 See [here](https://github.com/powerline/powerline/issues/453) for help.  
 See [here](Theming/#Fonts) for installing corresponding regular fonts.  
-***
+- - -
 
 ##Plugin: Syntastic
 
@@ -177,13 +177,13 @@ Add this line to init.vim:
 ```
 let g:syntastic_enable_r_lintr_checker = 1
 ```
-***
+- - -
 ##Plugin: Vim-Fugitive 
 Add the following line to the package section of init.vim: 
 ```
 Plug 'tpope/vim-fugitive'
 ```
-***
+- - -
 ##Plugin: Vim-Gitgutter
 Add the following line to the package section of init.vim: 
 ```
@@ -196,13 +196,13 @@ Add these lines to init.vim:
 " Usefule for vim-gitgutter, as default update is 4 seconds
 set updatetime=250
 ```
-***
+- - -
 ##Plugin: NerdCommenter
 Add the following line to the package section of init.vim:
 ```
 Plug 'scrooloose/nerdcommenter'
 ```
-***
+- - -
 ##Plugin: Vim-Fish
 Add this line to your plugin section:  
 ```
@@ -220,7 +220,7 @@ autocmd FileType fish setlocal textwidth=79
 autocmd FileType fish setlocal foldmethod=expr
 ```
 Note that vim-fish adds a syntastic linter.  
-***
+- - -
 
 ## Vim-Javascript
 
@@ -236,13 +236,13 @@ Add this line to init.vim
 ```
 Plug 'JamshedVesuna/vim-markdown-preview' {'for': 'markdown'}
 ```
-***
+- - -
 
 ## Keybindings
 
 Add these to the init.vim:  
 - `nmap <space> zz` to map space to centering the current line
-***
+- - -
 
 ## Miscellaneous
 
@@ -257,4 +257,4 @@ Add the following lines to init.vim:
 - `set timeoutlen=1000 ttimeoutlen=0` see [here](http://www.johnhawthorn.com/2012/09/vi-escape-delays/)
 - `autocmd BufNewFile,BufReadPost *.md set filetype=markdown` set .md file to be interpreted as markdown
 - `let g:markdown_fenced_languages = ['html', 'python', 'bash=sh', 'javascript', 'fish' ]` set fenced code block syntax languages
-***
+- - -
