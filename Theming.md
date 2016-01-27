@@ -153,3 +153,9 @@ Now add this line to .tmux.conf:
 ```
 source ~/.config/theme/tmux-theme-base16.conf
 ```
+
+## Firefox
+Install these addons:  
+-Hide Tab Bar With One Tab
+-Hide Navigation Bar
+-Hide Scrollbars
