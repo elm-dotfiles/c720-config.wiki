@@ -1,56 +1,65 @@
-#NVim configuration
+# NeoVim Setup
 
-Here I explain every step of my nvim setup.  
+Here I explain my neovim installation and configuration.
 
 ## NeoVim
 
 I chose to use neovim. Follow these steps to install it:
+
 ```
 sudo add-apt-repository ppa:neovim-ppa/unstable
 sudo apt-get update
 sudo apt-get install neovim
 ```
+
 Create a config file:
+
 ```
 touch ~/.config/nvim/init.vim
 ```
-- - - 
 
 ## Vim-plug
 
 Install vim-plug:
+
 ```
 curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 ```
 
 Add these two lines to the top of ~/.config/nvim/init.vim:
+
 ```
 call plug#begin('~/.vim/plugged')
 call plug#end()
 ```
 
-Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug).  
+Plugins are added between these lines using the syntax described [here](https://github.com/junegunn/vim-plug).
 Install plugins with `:PlugInstall`
-- - -
 
-##Plugin: Airline-Status
+## Plugin: Airline-Status
 
 Add this line in the plugin section
+
 ```
 Plug 'bling/vim-airline'
 ```
+
 Create a section in the init.vim for airline-status, and add this line:
+
 ```
-set laststatus=2		" Allows airline-status to always appear
+set laststatus=2
 ```
 
 ### Powerline fonts
 
 Add this line to your airline-status section in init.vim:
+
 ```
 let g:airline_powerline_fonts = 1
 ```
+
 Install the patched fonts:
+
 ```
 cd ~/Downloads
 git clone https://github.com/powerline/fonts.git
@@ -58,182 +67,241 @@ cd fonts
 ./install.sh
 cp -r ~/.local/share/fonts ~/.fonts  #I'd rather have it here, your choice
 ```
-Add/modify this line to ~/.Xresources, replacing the font with your favorite from [here](https://github.com/powerline/fonts):
+
+Add/modify this line to ~/.Xresources,
+ replacing the font with your favorite from
+ [here](https://github.com/powerline/fonts)
+
 ```
-URxvt.font: xft:Roboto Mono Medium:pixelsize=12:antialias=true:hinting=true,xft:Roboto Mono Medium for Powerline:pixelsize=12:antialias=true:hinting=true
+URxvt.font: xft:Roboto Mono Medium:pixelsize=12:antialias=true:hinting=true,
+ xft:Roboto Mono Medium for Powerline:pixelsize=12:antialias=true:hinting=true
 ```
-Feel free to modify the bold and italic fonts as well, not sure if you need to.  
+
+Feel free to modify the bold and italic fonts as well, not sure if you need to.
 Run this, and restart your chroot:
+
 ```
 sudo fc-cache -f -v
 ```
-You are essentually setting a backup font for when symbols aren't recognized.  
-See [here](https://github.com/powerline/powerline/issues/453) for help.  
-See [here](Theming/#Fonts) for installing corresponding regular fonts.  
-- - -
 
-##Plugin: Syntastic
+You are essentually setting a backup font for when symbols aren't recognized.
+See [here](https://github.com/powerline/powerline/issues/453) for help.
+See [here](Theming/#Fonts) for installing corresponding regular fonts.
+
+## Plugin: Syntastic
 
 Add this line to plugin section of init.vim:
+
 ```
 Plug 'scrooloose/syntastic'
 ```
+
 Add a syntastic section to init.vim, and add these lines for default configuration:
 
-###SQL Linter
+### SQL Linter
 
 Install sqlint:
+
 ```
 sudo gem install rake rspec bundler pg_query
 sudo gem install sqlint
 ```
 
 Add this line to your init.vim
+
 ```
 let g:syntastic_sql_checkers = ['sqlint']
 ```
 
-###Javascript Linter  
+### Javascript Linter
 
 Install eslint:
+
 ```
 sudo npm install eslint -g
 ```
+
 Add this line to init.vim:
+
 ```
-let g:syntastic_javascript_checkers = ['eslint'] 
+let g:syntastic_javascript_checkers = ['eslint']
 ```
 
-###HTML Linter 
+### HTML Linter
+
 Install jshint:
+
 ```
 sudo npm install jshint -g
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_html_checkers = ['jshint']
 ```
 
-###LESS Linter  
+### LESS Linter
+
 Install LESS:
+
 ```
 sudo npm install less -g
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_LESS_checkers = ['lessc']
 ```
 
-###Jade Linter 
+### Jade Linter
+
 Install jade-lint:
+
 ```
 sudo npm install jade-lint -g
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_jade_checkers = ['jade_lint']
 ```
 
-###JSON Linter
+### JSON Linter
+
 Install json-lint:
+
 ```
 sudo npm install json-lint -g
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_json_checkers = ['jsonlint']
 ```
-###Markdown Linter 
+
+### Markdown Linter
+
 Install mdl
+
 ```
 sudo gem install mdl
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_markdown_checkers = ['mdl']
 ```
 
-###Python Linter  
+### Python Linter
+
 Install flake8:
+
 ```
 sudo pip install flake8
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_python_checkers = ['flake8']
 ```
 
-###R Linter
+### R Linter
+
 Dependency:
+
 ```
 sudo apt-get install apt-get install libcurl4-gnutls-dev
 ```
+
 Open R with `sudo R` and do the following:
+
 ```
 install.packages('devtools',dependencies=TRUE)
 install_github('https://github.com/jimhester/lintr')
 ```
+
 Add this line to init.vim:
+
 ```
 let g:syntastic_enable_r_lintr_checker = 1
 ```
-- - -
-##Plugin: Vim-Fugitive 
-Add the following line to the package section of init.vim: 
+
+## Plugin: Vim-Fugitive
+
+Add the following line to the package section of init.vim:
+
 ```
 Plug 'tpope/vim-fugitive'
 ```
-- - -
-##Plugin: Vim-Gitgutter
-Add the following line to the package section of init.vim: 
+
+## Plugin: Vim-Gitgutter
+
+Add the following line to the package section of init.vim:
+
 ```
 Plug 'airblade/vim-gitgutter'
-``` 
+```
 
-Add these lines to init.vim: 
+Add these lines to init.vim:
+
 ```
 " Set update time
 " Usefule for vim-gitgutter, as default update is 4 seconds
 set updatetime=250
 ```
-- - -
-##Plugin: NerdCommenter
+
+## Plugin: NerdCommenter
+
 Add the following line to the package section of init.vim:
+
 ```
 Plug 'scrooloose/nerdcommenter'
 ```
-- - -
 
+## Plugin: Vim-Markdown
 
-
-##Plugin: Vim-Markdown
 Add the following line to init.vim:
+
 ```
 Plug 'plasticboy/vim-markdown'
 ```
-Add this line for folding at 3 level headers: 
+
+Add this line for folding at 3 level headers:
+
 ```
-let g:vim_markdown_folding_level = 3 
+let g:vim_markdown_folding_level = 3
 ```
 
-##Plugin: Vim-Fish
+## Plugin: Vim-Fish
+
 Add this line to your plugin section:
+
 ```
 Plug 'dag/vim-fish' {'for: 'fish'}
 ```
-Make sure these are in your init.vim: 
+
+Make sure these are in your init.vim:
+
 ```
 syntax enable
 filetype plugin indent on
 ```
+
 Add these commands to init.vim:
+
 ```
 autocmd FileType fish compiler fish
 autocmd FileType fish setlocal textwidth=79
 autocmd FileType fish setlocal foldmethod=expr
 ```
-Note that vim-fish adds a syntastic linter.  
-- - -
+
+Note that vim-fish adds a syntastic linter
 
 ## Vim-Javascript
 
@@ -243,30 +311,47 @@ Add this line to init.vim
 Plug 'pangloss/vim-javascript' {'for': 'javascript'}
 ```
 
-## Vim-Markdown Preview
+## Plugin: Vim-Markdown Preview
 
 Add this line to init.vim
+
 ```
 Plug 'JamshedVesuna/vim-markdown-preview' {'for': 'markdown'}
 ```
-- - -
+
+Install grip:
+
+```
+sudo pip install grip
+```
+
+Add this line:
+
+```
+let vim_markdown_preview_github=1
+```
 
 ## Keybindings
 
-Add these to the init.vim:  
+Add these to the init.vim:
+
 - `nmap <space> zz` to map space to centering the current line
-- - -
 
 ## Miscellaneous
 
-Add the following lines to init.vim:  
-- `let mapleader = ","` to change the mapleader to ,  
+Add the following lines to init.vim:
+
+- `let mapleader = ","` to change the mapleader to ,
 - `set number` to add line numbers
 - `set relativenumber` for relative line numbers
-  - Note, that when number and relative number are enabled, every line but the current line is relative
-- `set cursorline` to highlight current line  
+  - Note, that when number and relative number are enabled,
+ every line but the current line is relative
+- `set cursorline` to highlight current line
 - `syntax enable` enable syntax highlighting
-- `filetype plugin indent on` turn on (if not on) filetype detection, indent scripts, filetype plugins 
+- `filetype plugin indent on` turn on (if not on)
+ filetype detection, indent scripts, filetype plugins
 - `set timeoutlen=1000 ttimeoutlen=0` see [here](http://www.johnhawthorn.com/2012/09/vi-escape-delays/)
-- `let g:markdown_fenced_languages = ['html', 'python', 'bash=sh', 'javascript', 'fish' ]` set fenced code block syntax languages
-- - -
+- `let g:markdown_fenced_languages
+ = ['html', 'python', 'bash=sh', 'javascript', 'fish' ]`
+ set fenced code block syntax languages
+
