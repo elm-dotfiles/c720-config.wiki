@@ -281,11 +281,9 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install r-base r-base-dev 
 ```
-
-###Chrome Web Browser
-
+###Firefox
 ```
-sudo apt-get install chromium-browser
+sudo apt get install firefox
 ```
 
 ###Others
