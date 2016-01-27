@@ -206,7 +206,7 @@ Plug 'scrooloose/nerdcommenter'
 ##Plugin: Vim-Fish
 Add this line to your plugin section:  
 ```
-Plug 'dag/vim-fish'
+Plug 'dag/vim-fish' {'for: 'fish'}
 ```
 Make sure these are in your init.vim: 
 ```
@@ -227,14 +227,14 @@ Note that vim-fish adds a syntastic linter.
 Add this line to init.vim
 
 ```
-Plug 'pangloss/vim-javascript'
+Plug 'pangloss/vim-javascript' {'for': 'javascript'}
 ```
 
 ## Vim-Markdown Preview
 
 Add this line to init.vim
 ```
-Plug '
+Plug 'JamshedVesuna/vim-markdown-preview' {'for': 'markdown'}
 ```
 ***
 
