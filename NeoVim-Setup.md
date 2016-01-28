@@ -353,6 +353,12 @@ Also install git plugin:
 Plug `Xuyuanp/nerdtree-git-plugin`
 ```
 
+Add a keybinding:
+
+```
+nmap <F10> :NERDTreeToggle<CR>
+```
+
 ## Plugin:vim-surround
 
 Add this to init.vim:
