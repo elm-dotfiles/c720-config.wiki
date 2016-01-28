@@ -396,6 +396,12 @@ The `--tern-completer` tag is for js
 Plug 'Valloric/YouCompleteMe', { 'do': './install.py --tern-completer' }
 ```
 
+I had to do this to get the installation to work:
+
+```
+sudo chown -R <usr>:<grp> ~/tmp
+```
+
 Install python dev libraries:
 
 ```
