@@ -353,6 +353,32 @@ Add this to init.vim:
 Plug 'tpope/vim-surround'
 ```
 
+## Plugin: tagbar
+
+Add the following to init.vim:
+
+```
+Plug 'majutsushi/tagbar'
+```
+
+Add a keybinding:
+
+```
+nmap <F8> :TagbarToggle<CR>
+```
+
+Install ctags:
+
+```
+cd ~/Downloads
+git clone https://github.com/universal-ctags/ctags.git
+cd ctags
+./autogen.sh
+./configure
+make
+sudo checkinstall
+```
+
 ## Keybindings
 
 Add these to the init.vim:
