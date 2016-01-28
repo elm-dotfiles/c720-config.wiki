@@ -331,6 +331,14 @@ Add this line:
 let vim_markdown_preview_github=1
 ```
 
+## The NERD Tree
+
+Add this line to init.vim:
+
+```
+Plug 'scrooloose/nerdtree'
+```
+
 ## Keybindings
 
 Add these to the init.vim:
