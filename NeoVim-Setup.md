@@ -339,6 +339,12 @@ Add this line to init.vim:
 Plug 'scrooloose/nerdtree'
 ```
 
+Also install git plugin:
+
+```
+Plug `Xuyuanp/nerdtree-git-plugin`
+```
+
 ## Keybindings
 
 Add these to the init.vim:
