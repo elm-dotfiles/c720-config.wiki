@@ -18,6 +18,14 @@ Create a config file:
 touch ~/.config/nvim/init.vim
 ```
 
+Install python 2/3 support:
+
+```
+sudo pip2 install neovim
+sudo apt-get install python3-pip
+sudo pip3 install neovim
+```
+
 ## Vim-plug
 
 Install vim-plug:
@@ -377,6 +385,21 @@ cd ctags
 ./configure
 make
 sudo checkinstall
+```
+
+## Plugin: youcompleteme
+
+Add the following lines to init.vim:
+The `--tern-completer` tag is for js
+
+```
+Plug 'Valloric/YouCompleteMe', { 'do': './install.py --tern-completer' }
+```
+
+Install python dev libraries:
+
+```
+sudo apt-get install python-dev
 ```
 
 ## Keybindings
