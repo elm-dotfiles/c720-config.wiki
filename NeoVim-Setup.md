@@ -303,7 +303,7 @@ autocmd FileType fish setlocal foldmethod=expr
 
 Note that vim-fish adds a syntastic linter
 
-## Vim-Javascript
+## Plugin: Vim-Javascript
 
 Add this line to init.vim
 
@@ -331,7 +331,7 @@ Add this line:
 let vim_markdown_preview_github=1
 ```
 
-## The NERD Tree
+## Plugin: The NERD Tree
 
 Add this line to init.vim:
 
@@ -343,6 +343,14 @@ Also install git plugin:
 
 ```
 Plug `Xuyuanp/nerdtree-git-plugin`
+```
+
+## Plugin:vim-surround
+
+Add this to init.vim:
+
+```
+Plug 'tpope/vim-surround'
 ```
 
 ## Keybindings
