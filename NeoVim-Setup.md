@@ -425,6 +425,7 @@ Add these to the init.vim:
 Add these to the init.vim:
 
 - `command Gwc Gwrite | Gcommit` git write then commit
+- `command TrimWhiteSpace %s/\s\+$//`
 
 ## Miscellaneous
 
