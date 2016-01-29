@@ -327,6 +327,7 @@ sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ \
  trusty-pgdg main" >> /etc/apt/sources.list.d/postgresql.list'
 sudo apt-get update
 sudo apt-get install postgresql-9.5 postgresql-contrib-9.5
+sudo /etc/init.d/postgresql start
 ```
 
 Log into newly created postgres account:
@@ -367,8 +368,6 @@ Connect to the db using new use
 ```
 sudo -i -u <usrname>
 ```
-
-### PostGIS
 
 Install postgis
 
