@@ -420,6 +420,12 @@ Add these to the init.vim:
 
 - `nmap <space> zz` to map space to centering the current line
 
+## Custom Commands
+
+Add these to the init.vim:
+
+- `command Gwc Gwrite | Gcommit` git write then commit
+
 ## Miscellaneous
 
 Add the following lines to init.vim:
