@@ -419,6 +419,7 @@ sudo apt-get install python-dev
 Add these to the init.vim:
 
 - `nmap <space> zz` to map space to centering the current line
+- `nnoremap <F2> :set norelativenumber!<CR>` toggle relative numbering
 
 ## Custom Commands
 
