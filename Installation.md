@@ -316,6 +316,74 @@ sudo apt-get install r-base r-base-dev
 sudo apt get install firefox
 ```
 
+### Postgresql
+
+Do these commands
+
+```
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \
+ sudo apt-key add -
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ \
+ trusty-pgdg main" >> /etc/apt/sources.list.d/postgresql.list'
+sudo apt-get update
+sudo apt-get install postgresql-9.5 postgresql-contrib-9.5
+```
+
+Log into newly created postgres account:
+
+```sh
+sudo -i -u postgres
+```
+
+Get the postgres prompt:
+
+```sh
+psql
+```
+
+and quit
+
+```sql
+\q
+```
+
+Creat user (use same name as your username):
+
+```sh
+creatuser <username> -d -s -P
+```
+
+Create the database for the new user:
+
+```sh
+createdb <username>
+createdb <otherdb>
+```
+
+I created another db called watermap for that project specifically
+
+Connect to the db using new use
+
+```
+sudo -i -u <usrname>
+```
+
+### PostGIS
+
+Install postgis
+
+```
+sudo apt-get install postgresql-9.5-postgis-2.2
+```
+
+login to psql and enter the following:
+
+```sql
+CREATE EXTENSION postgis;
+```
+
+login to each db and do this
+
 ### Others
 
 ## Miscellaneous
