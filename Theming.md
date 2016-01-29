@@ -24,6 +24,13 @@ Remove the scrollbar by adding these lines to your .Xresources
 ! URxvt no scrollbar
 URxvt.scrollBar: false
 ```
+
+Remove annoying padding:
+
+```
+URxvt.internalBorder:  0
+```
+
 ***
 ## Fonts
 Download and extract some fonts from [here](http://google.com/fonts).  
