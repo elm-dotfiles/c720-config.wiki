@@ -25,10 +25,10 @@ Remove the scrollbar by adding these lines to your .Xresources
 URxvt.scrollBar: false
 ```
 
-Remove annoying padding:
+Change padding:
 
 ```
-URxvt.internalBorder:  0
+URxvt.internalBorder:  <your choice>
 ```
 
 ***
