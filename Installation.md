@@ -271,12 +271,41 @@ echo '# ranger default text editor' >> ~/.profile
 echo 'export EDITOR="nvim"' >> ~/.profile
 ```
 
+### Fish Shell
+
+See the fish section of the wiki.
+
 ### Nodejs
 
-Install nodejs and npm:
+Install nodejs 5.5.0 and npm:
+
+You need NVM to do that.
+
+Do this:
 
 ```
-sudo apt-get install nodejs npm nodejs-legacy
+git clone https://github.com/creationix/nvm.git ~/.nvm
+cd ~/.nvm
+git checkout (git describe --abbrev=0 --tags)
+```
+
+Get a wrapper for the fish shell
+
+```
+cd ~/.nvm
+wget https://raw.githubusercontent.com/passcod/nvm-fish-wrapper/master/nvm.fish
+echo "set -x NVM_DIR ~/.nvm"
+source $NVM_DIR/nvm.fish
+```
+
+That should "install" nvm.
+
+Now exit fish and reenter.
+
+Install nodejs:
+
+```
+nvm install 5.5.0
 ```
 
 ### Ruby
