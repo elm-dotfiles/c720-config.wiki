@@ -308,6 +308,8 @@ Install nodejs:
 nvm install 5.5.0
 ```
 
+Note that node will not be installed for root. This may be good or bad.
+
 ### Ruby
 
 Update rubygem:
@@ -413,6 +415,12 @@ CREATE EXTENSION postgis;
 login to each db and do this
 
 ### Others
+
+whois:
+
+```
+sudo apt-get install whois
+```
 
 ## Miscellaneous
 
