@@ -376,6 +376,8 @@ Connect to the db using new use
 sudo -i -u <usrname>
 ```
 
+### Postgis
+
 Install postgis
 
 ```
@@ -395,6 +397,12 @@ login to each db and do this
 
 ```
 sudo apt-get install qgis
+```
+
+### PGADMIN3
+
+```
+sudo apt-get install pgadmin3
 ```
 
 ### jq
