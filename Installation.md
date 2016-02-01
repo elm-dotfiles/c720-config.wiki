@@ -355,6 +355,8 @@ and quit
 \q
 ```
 
+Note: this shouldn't be a problem, but make sure that your db is UTF8.
+
 Creat user (use same name as your username):
 
 ```sh
@@ -365,12 +367,9 @@ Create the database for the new user:
 
 ```sh
 createdb <username>
-createdb <otherdb>
 ```
 
-I created another db called watermap for that project specifically
-
-Connect to the db using new use
+Log back into your user account
 
 ```
 sudo -i -u <usrname>
