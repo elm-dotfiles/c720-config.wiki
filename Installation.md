@@ -390,6 +390,27 @@ CREATE EXTENSION postgis;
 
 login to each db and do this
 
+### QGIS
+
+```
+sudo apt-get install qgis
+```
+
+### jq
+
+A command line json tool
+
+```
+sudo apt-get install flex bison libtool
+cd ~/Downloads
+git clone https://github.com/stedolan/jq.git
+cd jq
+autoreconf -i
+make check
+# ignore errors
+sudo make install
+```
+
 ### Others
 
 whois:
