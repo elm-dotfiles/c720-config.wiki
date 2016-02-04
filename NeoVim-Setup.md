@@ -322,7 +322,7 @@ Plug 'pangloss/vim-javascript' {'for': 'javascript'}
 For folding add this line:
 
 ```
-autocmd FileType javaScript setlocal foldmethod=syntax
+autocmd FileType javaScript setlocal foldmethod=indent
 ```
 
 ## Plugin: Vim-Markdown Preview
