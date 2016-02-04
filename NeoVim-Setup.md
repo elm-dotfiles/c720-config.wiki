@@ -421,6 +421,27 @@ Add this to init.vim:
 ```
 Plug: 'Raimondi/delimitMate'
 ```
+## Plugin: javascript-libraries-syntax.vim
+
+Add this to plugin section of init.vim...
+
+```
+Plug: 'othree/javascript-libraries-syntax.vim'
+```
+
+And this somewhere else:
+
+```
+let g:used_javascript_libs = 'lodash,angularjs,angularui'
+```
+
+## Plugin: Tern_for_vim
+
+Add this to plugin section of init.vim:
+
+```
+Plug 'ternjs/tern_for_vim'
+```
 
 ## Keybindings
 
