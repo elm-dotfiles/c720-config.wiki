@@ -414,6 +414,14 @@ Install python dev libraries:
 sudo apt-get install python-dev
 ```
 
+## Plugin: DelimitMate
+
+Add this to init.vim:
+
+```
+Plug: 'Raimondi/delimitMate'
+```
+
 ## Keybindings
 
 Add these to the init.vim:
