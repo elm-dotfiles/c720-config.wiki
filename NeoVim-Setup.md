@@ -319,6 +319,12 @@ Add this line to init.vim
 Plug 'pangloss/vim-javascript' {'for': 'javascript'}
 ```
 
+For folding add this line:
+
+```
+autocmd FileType javaScript setlocal foldmethod=syntax
+```
+
 ## Plugin: Vim-Markdown Preview
 
 Add this line to init.vim
