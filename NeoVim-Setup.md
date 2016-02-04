@@ -453,4 +453,7 @@ Add the following lines to init.vim:
 - `let g:markdown_fenced_languages
  = ['html', 'python', 'bash=sh', 'javascript', 'fish' ]`
  set fenced code block syntax languages
-
+- `autocmd Filetype javascript setlocal tabstop=4`
+ set tablength to 4 for js
+- `autocmd Filetype javascript setlocal shiftwidth=4`
+ set shiftwidth to 4 for js
