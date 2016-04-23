@@ -5,6 +5,10 @@ This is a guide to installing and configuring my minimalist setup for an Acer
 C720 chromebook with crouton, and Ubuntu Trusty Tahr.
 It uses bspwm as the window manager.
 
+## Chromebrew
+
+Optionally you can install chromebrew for a few command line tools to run natively:[link](http://skycocker.github.io/chromebrew/)
+
 ## The Basics
 
 Install ubuntu "trusty" with just xorg, xiwi, and keyboard packages:
